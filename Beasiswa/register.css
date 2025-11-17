@@ -1,0 +1,109 @@
+
+
+/* Page background only; don't change layout flow (keep navbar/footer natural) */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-attachment: fixed;
+    color: #222;
+}
+
+/* Target the registration form container only (applies when the element has both mt-5 and mb-5)
+   This centers the card and preserves the normal flow for navbar/footer */
+.container.mt-5.mb-5 {
+    background-color: #fff;
+    padding: 28px 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    max-width: 420px;
+    margin: 4.5rem auto; /* push below navbar */
+    text-align: left;
+}
+
+
+.container.mt-5.mb-5 h1 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.container.mt-5.mb-5 p {
+    margin-bottom: 12px;
+    color: #666;
+}
+
+
+label {
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.18s ease-in-out, box-shadow 0.18s;
+}
+
+input:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 0 3px rgba(108,99,255,0.08);
+    outline: none;
+}
+
+
+button {
+    background-color: #6c63ff;
+    color: #fff;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.18s ease-in-out;
+}
+
+button:hover {
+    background-color: #574b90;
+}
+
+
+div p {
+    margin-top: 12px;
+    color: #555;
+}
+
+div p a {
+    color: #6c63ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+div p a:hover {
+    text-decoration: underline;
+}
+
+/* Ensure footer sits below content (no absolute/fixed positioning) */
+.footer-custom{position:static}
+
+/* Navbar adjustments: center brand, keep toggler to the right and nav links centered */
+.navbar-custom .container{position:relative; display:flex; justify-content:center; align-items:center}
+.navbar-custom .navbar-brand{position:absolute; left:50%; transform:translateX(-50%);}
+.navbar-custom .navbar-toggler{position:absolute; right:1rem}
+.navbar-custom .collapse{display:flex; justify-content:center}
+
+/* Make footer container wider so it doesn't sit beside the narrowed form container */
+.footer-custom > .container{max-width:1100px; margin:0 auto}
